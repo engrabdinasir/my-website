@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- SECURITY RULE: the browser may only load files from this website, and numbers from OpenAlex -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.openalex.org; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Dr. Abdinasir Hirsi</title>
+<meta name="description" content="Dr. Abdinasir Hirsi researches AI-based detection of DDoS attacks in software-defined networks. Publications, teaching, AiNetSec Lab and services.">
+<meta name="theme-color" content="#08101f">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. TOP BAR AND MENU -->
+<header>
+  <a class="name" href="#top">Abdinasir Hirsi</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#papers">Publications</a>
+    <a href="#skills">Skills</a>
+    <a href="#awards">Awards</a>
+    <a href="#training">Training</a>
+    <a href="#services">Services</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- 2. FIRST SCREEN -->
+<section id="top">
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="art"><img src="portrait.webp" width="960" height="1206" alt="Portrait of Dr. Abdinasir Hirsi"></div>
+  <div class="intro">
+    <h1>Dr. Abdinasir Hirsi</h1>
+    <p>Cybersecurity researcher. I use AI to detect and stop DDoS attacks in software-defined networks. Founder and Director of AiNetSec Lab.</p>
+    <div class="buttons">
+      <a class="button" href="#papers">My papers</a>
+      <a class="button light" href="Abdinasir-Hirsi-CV.pdf" target="_blank" rel="noopener">Open my CV</a>
+    </div>
+    <div class="demo"><span>Simulation: <b id="status" class="normal">Normal traffic</b></span><button id="pause">Pause</button></div>
+  </div>
+</section>
+
+<!-- NUMBERS: numbers.js updates citations and h-index by itself each time the page opens -->
+<section id="numbers" aria-label="Research in numbers">
+  <p><b id="n-papers">37</b>publications</p>
+  <p><b id="n-citations">642</b>citations</p>
+  <p><b id="n-hindex">13</b>h-index</p>
+  <small>Citations and h-index from <a href="https://openalex.org/authors/A5049356639">OpenAlex</a>, <span id="n-date">December 2026</span>. On <a href="https://scholar.google.com/citations?user=1DR0OgcAAAAJ&hl=en">Google Scholar</a>: 676 citations, h-index 14 (December 2026).</small>
+</section>
+
+<!-- YOUR CV STARTS HERE -->
+<section id="education" class="cv">
+  <h2>Education</h2>
+  <div class="row"><time>Mar 2023 – Feb 2026</time><div><p><b>Ph.D. Electrical Engineering (Communication Engineering)</b>, Universiti Tun Hussein Onn Malaysia. <b>CGPA: 4.0/4.0.</b></p><p><b>Graduate on Time</b>, and recipient of the <b>Best Publication Award</b>, UTHM Convocation, 28 December 2026.</p><p><b>Supervisor:</b> Prof. Dr. Lukman Hanif Bin Muhammad Audah.</p><p><b>Thesis:</b> <i>Detection and Mitigation of Flooding DDoS Attacks in the Control and Data Planes of Software-Defined Networks Using Supervised Machine Learning Techniques.</i></p></div></div>
+  <div class="row"><time>Jan 2019 – Feb 2021</time><div><p><b>M.S. Electrical Engineering (Communication Engineering)</b>, Bahria University, Karachi, Pakistan. <b>CGPA: 3.74/4.0.</b></p><p><b>Supervisor:</b> Prof. Dr. Haroon Rasheed.</p><p><b>Thesis:</b> <i>Performance Analysis of Massive MIMO on THz Communications</i> (Grade: A).</p></div></div>
+  <div class="row"><time>Jan 2015 – Dec 2018</time><div><p><b>B.S. Telecommunication Engineering</b>, Mohammad Ali Jinnah University, Karachi, Pakistan.</p><p><b>Supervisor:</b> Dr. Waheeduddin Hyder.</p><p><b>Thesis:</b> <i>Underwater Surveillance System (UWSS)</i> (Grade: A).</p></div></div>
+</section>
+
+<section id="experience" class="cv">
+  <h2>Employment history</h2>
+  <div class="row"><time>Sep 2023 – Present</time><div><p><b>Founder and Director</b>, AiNetSec Lab, <a href="https://ainetsec.org/">ainetsec.org</a></p><p>Founded and leads an independent AI and cybersecurity research laboratory. Supervised <b>10 researchers</b> and published <b>10 Scopus and Web of Science indexed articles</b>, including Q1 journals and IEEE conference proceedings.</p></div></div>
+  <div class="row"><time>Mar 2023 – Mar 2026</time><div><p><b>Graduate Research Assistant</b>, Advanced Telecommunication Research Center (ATRC), Universiti Tun Hussein Onn Malaysia.</p><p><b>Grant:</b> FRGS/1/2022/TK07/UTHM/02/25.</p></div></div>
+  <div class="row"><time>Sep 2022 – Present</time><div><p><b>Lecturer</b>, Department of Telecommunication Engineering, East Africa University, Bosaso, Somalia.</p><p><b>Courses:</b> Computer Network and Security, Digital Communication, Optical Communication, Research Methodology.</p></div></div>
+  <div class="row"><time>Aug 2021 – Present</time><div><p><b>Cisco CCNA Instructor</b>, T-Hub Innovation Center, Puntland, Somalia.</p><p>Teaches the CCNA syllabus, and develops slides and labs for networking fundamentals, switching and routing, infrastructure services and security.</p></div></div>
+  <div class="row"><time>Jul 2021 – Apr 2023</time><div><p><b>Core Network Engineer</b>, Somtel Telecommunication Company, Somalia.</p><p>Handled PS/CS core network projects, monitored KPIs, prepared performance reports, ran system backups and solved hardware and software faults.</p></div></div>
+  <div class="row"><time>Dec 2019 – Feb 2020</time><div><p><b>Trainee, NOC Engineer</b>, Pakistan Telecommunication Company Limited (PTCL), Karachi, Pakistan.</p><p>Worked in network deployment on the PTCL Network Transformation Project and quality testing of OLTs.</p></div></div>
+  <div class="row"><time>Jul 2018 – Aug 2018</time><div><p><b>Trainee, NOC Engineer</b>, Somtel Telecommunication Company, Somalia.</p><p>Worked across transmission, radio, base stations, core network, intelligent network and the operations center.</p></div></div>
+</section>
+
+<section id="papers" class="cv">
+  <h2>Publications</h2>
+  <input id="search" type="search" placeholder="Search by title, author, journal or year" aria-label="Search publications">
+  <div class="filters">
+    <button data-show="all" aria-pressed="true">All</button>
+    <button data-show="first" aria-pressed="false">First author</button>
+    <button data-show="journal" aria-pressed="false">Journals</button>
+    <button data-show="conference" aria-pressed="false">Conferences</button>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div id="list"></div>
+  <button id="more" class="button">Show all</button>
+  <p class="links"><a href="https://scholar.google.com/citations?user=1DR0OgcAAAAJ&hl=en">Google Scholar</a><a href="https://www.scopus.com/authid/detail.uri?authorId=59370064100">Scopus</a><a href="https://www.webofscience.com/wos/author/record/KOD-6462-2024">Web of Science</a><a href="https://orcid.org/0000-0001-8543-6134">ORCID</a></p>
+</section>
+
+<section id="ip" class="cv">
+  <h2>Datasets, IP and proposals</h2>
+  <h3>Published dataset</h3>
+  <ol class="numbers"><li><b>Abdinasir Hirsi</b>, L. Audah, and A. Salh, <a href="https://doi.org/10.17632/b7vw628825.1">SDN-DDoS Traffic Dataset</a>, version V1, 2024.</li></ol>
+  <h3>Intellectual property</h3>
+  <ol class="numbers"><li><b>Abdinasir Hirsi</b>, L. Audah, and A. Salh, <i>DDoS Detection in SDN Using a Custom-Generated Dataset and Ensemble Machine Learning Methods</i>, copyright, application LY2026J01824, lead, 2026.</li>
+  <li>S. Adeeb, <b>Abdinasir Hirsi</b>, and L. Audah, <i>Improving Energy Efficiency and Battery Level in Energy Harvesting IoT URLLC System Using Deep Reinforcement Learning (DRL)</i>, copyright, application LY2026J01745, author, 2026.</li></ol>
+  <h3>Research proposal</h3>
+  <div class="row"><time>2026</time><div><p><b>AI-Driven Multi-Plane Security Framework for SDN-Enabled 6G Networks.</b> Grant proposal aligned with Saudi Vision 2030, using deep learning, reinforcement learning and federated learning. Developed with Prof. Dr. Lukman Audah (UTHM) and Dr. Mohammed A. Alhartomi (University of Tabuk).</p></div></div>
+</section>
+
+<section id="skills" class="cv">
+  <h2>Skills and certifications</h2>
+  <h3>Technical skills</h3>
+  <div class="row"><time>Programming</time><div><p>Python, C, MATLAB and Simulink, Arduino, LaTeX</p></div></div>
+  <div class="row"><time>Network and security</time><div><p>Cisco devices, Cambium cnMatrix, FortiGate Firewall, FortiAnalyzer, FortiClient, FortiEMS, Graylog, Checkmk, Yeastar S300 VoIP PBX</p></div></div>
+  <div class="row"><time>Operating systems</time><div><p>Windows, Debian-based Linux (Ubuntu), Android</p></div></div>
+  <div class="row"><time>Memberships</time><div><p>IEEE, IEEE Systems Council, IEEE Young Professionals, Board of Engineers Malaysia (BEM)</p></div></div>
+  <h3>Professional certifications</h3>
+  <div class="row"><time>Cisco</time><div><p><b>CCNA</b>, Routing and Switching</p><p><b>CCNP</b>, in progress</p></div></div>
+  <div class="row"><time>Fortinet</time><div><p><b>Network Security Expert</b>, levels 1 to 3 (NSE 1, 2 and 3)</p></div></div>
+</section>
+
+<section id="awards" class="cv">
+  <h2>Awards and achievements</h2>
+  <div class="row"><time>2026</time><div><p><b>Best Publication Award</b>, UTHM Convocation.</p></div></div>
+  <div class="row"><time>2026</time><div><p><b>Developer of the UTHM LaTeX Thesis Template</b>, the official template for M.S. and Ph.D. students. <a href="https://cgs.uthm.edu.my/download/thesis-template-latex">See it at the Centre for Graduate Studies</a></p></div></div>
+  <div class="row"><time>2025</time><div><p><b>First place, Fundamental and Applied Research</b>, 2nd Postgraduate Seminar in Electrical and Electronic Engineering, UTHM, 24 June 2025.</p></div></div>
+  <div class="row"><time>2019</time><div><p><b>100% Attendance Achievement</b>, postgraduate coursework.</p></div></div>
+  <div class="row"><time>2018</time><div><p><b>Excellent Academic Performance Award</b>, from the President of Mohammad Ali Jinnah University.</p></div></div>
+</section>
+
+<section id="training" class="cv">
+  <h2>Training and supervision</h2>
+  <h3>Training I delivered</h3>
+  <div class="row"><time>2024</time><div><p><b>Inspiring Postgraduate Students</b>, UTHM, Malaysia</p><p><b>Study Opportunities in Malaysia for Somali Students</b>, T-Hub, Somalia</p></div></div>
+  <div class="row"><time>2023</time><div><p><a href="https://www.youtube.com/watch?v=spO_yyW8XpQ"><b>Career Path Industry 4.0 for AI and Cybersecurity</b></a>, T-Hub, Somalia</p><p><b>Fundamentals of Networking Engineering</b>, seven days, T-Hub, Somalia</p><p><b>Cisco CCNA (200-301)</b>, two months, Gollis University, Somalia</p></div></div>
+  <div class="row"><time>2022</time><div><p>Keynote: <b>Cybersecurity Awareness of Personal Information Safety</b>, UTP, Malaysia</p><p>Keynote: <b>Fundamentals of Telecom Engineering</b>, East Africa University, Somalia</p></div></div>
+  <h3>Supervision and short courses</h3>
+  <div class="row"><time>2023 – 2025</time><div><p><b>Undergraduate thesis supervision:</b> 20 final-year students in telecommunications, networking and cybersecurity.</p></div></div>
+  <div class="row"><time>2023</time><div><p><b>Tips and Tricks for High Impact Publication</b>, UTP, Malaysia</p><p><b>How to Write a Review Journal</b> and <b>The Significance of Critical Thinking</b>, UTM, Malaysia</p><p><b>IEEE Authorship and Open Access Symposium</b></p><p><b>Insight to Research Publications</b>, UTHM, Malaysia</p></div></div>
+  <div class="row"><time>2019 – 2021</time><div><p><b>Future Internet Architecture</b> and <b>Student Professional Awareness Conference</b>, IEEE Karachi</p><p><b>IEEE workshops</b> on instrumentation and control, system engineering design, and facial recognition</p><p><b>International Data Science Conference</b>, Mohammad Ali Jinnah University</p></div></div>
+</section>
+
+<section id="services" class="cv">
+  <h2>Services</h2>
+  <div class="row"><time>Workshops</time><div><p>Cybersecurity awareness, CCNA networking, research methods and careers in AI, for universities and organisations.</p></div></div>
+  <div class="row"><time>Proofreading</time><div><p>Grammar, structure and consistent formatting for theses and papers, with detailed feedback.</p></div></div>
+  <div class="row"><time>Proposals</time><div><p>Help to turn your idea into a clear, well-structured research proposal.</p></div></div>
+  <div class="row"><time>Online course</time><div><p><a href="https://www.udemy.com/course/somali-language-guide-to-matlab-for-engineers-basics-to-advance/">MATLAB for engineers, taught in Somali, on Udemy</a></p></div></div>
+</section>
+
+<section id="blog" class="cv">
+  <h2>Cybersecurity blog</h2>
+  <div class="row"><time>Articles</time><div><p><a href="blog.html#wifi">Protect your computer from Wi-Fi hacking</a></p><p><a href="blog.html#students">Security awareness for students</a></p><p><a href="blog.html#women">Security awareness for women</a></p><p><a href="blog.html#children">Security awareness for children</a></p><p><a href="blog.html#government">Security awareness for government employees</a></p><p><a href="blog.html#police">Security awareness for police officers</a></p><p><a href="blog.html#after-attack">What to do after a cyberattack</a></p><p><a href="blog.html#uber" lang="so">Maxay shirkadaha ganacsiga Soomaalidu ka baran karaan weerarka dhanka internetka ee lagu qaaday Uber?</a></p></div></div>
+</section>
+
+<section id="references" class="cv">
+  <h2>References</h2>
+  <div class="refs">
+    <div><p><b>Prof. Dr. Lukman Audah</b></p><p>Professor and Deputy Dean, Faculty of Electrical and Electronic Engineering, UTHM, Malaysia</p><p><i>PhD supervisor</i></p></div>
+    <div><p><b>Prof. Dr. Haroon Rasheed</b></p><p>Senior Professor, Department of Electrical Engineering, Bahria University, Karachi, Pakistan</p><p><i>MS supervisor</i></p></div>
+    <div><p><b>Asst. Prof. Dr. Adeb Salh</b></p><p>Faculty of Information and Communication Technology, Universiti Tunku Abdul Rahman, Malaysia</p><p><i>PhD co-supervisor</i></p></div>
+  </div>
+  <p>Contact details are available on request.</p>
+</section>
+
+<!-- 10. CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>For research, training or a talk, write to me:</p>
+  <p class="mail">abdinasir [at] ainetsec.org</p>
+  <button id="copy" class="button">Copy email address</button>
+  <p class="links">
+    <a href="https://www.linkedin.com/in/engrabdinasir/">LinkedIn</a>
+    <a href="https://github.com/engrabdinasir">GitHub</a>
+    <a href="https://www.youtube.com/@engrabdinasir">YouTube</a>
+    <a href="https://twitter.com/engrabdinasir">X</a>
+    <a href="https://www.facebook.com/engrabdinasir/">Facebook</a>
+    <a href="https://www.instagram.com/engrabdinasir/">Instagram</a>
+  </p>
+  <p>© 2026 Abdinasir Hirsi Abdi</p>
+</section>
+</main>
+
+<script src="papers.js"></script>
+<script src="script.js"></script>
+<script src="numbers.js"></script>
+<script src="network.js"></script>
+</body>
+</html>
